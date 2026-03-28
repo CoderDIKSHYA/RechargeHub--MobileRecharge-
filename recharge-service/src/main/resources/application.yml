@@ -1,0 +1,40 @@
+server:
+  port: 8086
+
+spring:
+  application:
+    name: recharge-service
+
+  datasource:
+    url: jdbc:oracle:thin:@host.docker.internal:1521:XE
+    driver-class-name: oracle.jdbc.OracleDriver
+    username: scott
+    password: DEVI
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.OracleDialect
+    show-sql: true
+
+# ❌ REMOVED spring.zipkin
+
+# ✅ CORRECT Zipkin config
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+
+  zipkin:
+    tracing:
+      endpoint: http://zipkin:9411/api/v2/spans
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+
+  instance:
+    prefer-ip-address: true

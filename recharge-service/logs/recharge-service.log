@@ -1,0 +1,55 @@
+2026-03-26 16:08:45 [main] INFO  com.example.recharge_service.controller.RechargeController - Fetching recharges for userId: 501
+2026-03-26 16:08:46 [main] INFO  com.example.recharge_service.controller.RechargeController - Fetching recharge by id: 1
+2026-03-26 16:08:46 [main] INFO  com.example.recharge_service.controller.RechargeController - Initiating recharge for userId: 501
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Calling payment service...
+2026-03-26 16:08:48 [main] ERROR com.example.recharge_service.service.RechargeService - Payment failed: Payment gateway error
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Calling payment service...
+2026-03-26 16:08:48 [main] INFO  com.example.recharge_service.service.RechargeService - Recharge successful for id: 1
+2026-03-27 11:49:16 [main] INFO  com.example.recharge_service.controller.RechargeController - Fetching recharges for userId: 501
+2026-03-27 11:49:16 [main] INFO  com.example.recharge_service.controller.RechargeController - Fetching recharge by id: 1
+2026-03-27 11:49:16 [main] INFO  com.example.recharge_service.controller.RechargeController - Initiating recharge for userId: 501
+2026-03-27 11:49:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 11:49:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 11:49:17 [main] INFO  com.example.recharge_service.service.RechargeService - Calling payment service...
+2026-03-27 11:49:17 [main] ERROR com.example.recharge_service.service.RechargeService - Payment failed: Payment gateway error
+2026-03-27 11:49:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 11:49:18 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 11:49:18 [main] INFO  com.example.recharge_service.service.RechargeService - Calling payment service...
+2026-03-27 11:49:18 [main] INFO  com.example.recharge_service.service.RechargeService - Recharge successful for id: 1
+2026-03-27 12:09:16 [main] INFO  com.example.recharge_service.controller.RechargeController - Fetching recharges for userId: 501
+2026-03-27 12:09:16 [main] INFO  com.example.recharge_service.controller.RechargeController - Fetching recharge by id: 1
+2026-03-27 12:09:16 [main] INFO  com.example.recharge_service.controller.RechargeController - Initiating recharge for userId: 501
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Calling payment service...
+2026-03-27 12:09:17 [main] ERROR com.example.recharge_service.service.RechargeService - Payment failed: Payment gateway error
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Calling payment service...
+2026-03-27 12:09:17 [main] INFO  com.example.recharge_service.service.RechargeService - Recharge successful for id: 1
+2026-03-27 21:35:04 [main] INFO  com.capg.RechargeHub.controller.RechargeController - Fetching recharges for userId: 501
+2026-03-27 21:35:05 [main] INFO  com.capg.RechargeHub.controller.RechargeController - Fetching recharge by id: 1
+2026-03-27 21:35:06 [main] INFO  com.capg.RechargeHub.controller.RechargeController - Initiating recharge for userId: 501
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Calling payment service...
+2026-03-27 21:35:09 [main] ERROR com.capg.RechargeHub.service.RechargeService - Payment failed: Payment gateway error
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Calling payment service...
+2026-03-27 21:35:09 [main] INFO  com.capg.RechargeHub.service.RechargeService - Recharge successful for id: 1
+2026-03-27 22:05:25 [main] INFO  com.capg.RechargeHub.controller.RechargeController - Fetching recharges for userId: 501
+2026-03-27 22:05:26 [main] INFO  com.capg.RechargeHub.controller.RechargeController - Fetching recharge by id: 1
+2026-03-27 22:05:29 [main] INFO  com.capg.RechargeHub.controller.RechargeController - Initiating recharge for userId: 501
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Calling payment service...
+2026-03-27 22:05:32 [main] ERROR com.capg.RechargeHub.service.RechargeService - Payment failed: Payment gateway error
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Starting recharge for userId: 501
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Calling payment service...
+2026-03-27 22:05:32 [main] INFO  com.capg.RechargeHub.service.RechargeService - Recharge successful for id: 1
